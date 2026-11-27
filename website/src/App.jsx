@@ -33,7 +33,7 @@ function App() {
         <Routes>
           {/* ── Public storefront routes — Navbar + Footer wrapper ── */}
           <Route path="/*" element={
-            <div className="bg-[#1A1A1A] text-[#FAF7F2] min-h-screen font-sans antialiased">
+            <div className="bg-[#2B2D31] text-[#F2EFE9] min-h-screen font-sans antialiased">
               <Navbar />
               <Routes>
                 <Route path="/" element={<HomeShowroom />} />

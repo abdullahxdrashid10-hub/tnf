@@ -6,15 +6,15 @@
 
 @layer base {
   body {
-    background-color: #1A1A1A;
-    color: #FAF7F2;
+    background-color: #2B2D31;
+    color: #F2EFE9;
     font-family: 'Playfair Display', serif; /* Gives you that elegant editorial heading look */
   }
 }
 
 
   h1, h2, h3, h4, h5, h6 {
-    color: #F8F6F2;
+    color: #F2EFE9;
     @apply font-serif tracking-tight;
   }
 

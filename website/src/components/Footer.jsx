@@ -14,7 +14,7 @@ function useFooterNav() {
 
 // ─── Shared link class ─────────────────────────────────────────────────────────
 const linkCls =
-  'text-[#FAF7F2]/60 hover:text-[#B87333] transition-colors duration-200 ' +
+  'text-[#F2EFE9]/60 hover:text-[#C98A4E] transition-colors duration-200 ' +
   'cursor-pointer text-xs font-light tracking-wide leading-relaxed';
 
 // ─── Column data ───────────────────────────────────────────────────────────────
@@ -46,17 +46,17 @@ const Footer = () => {
   return (
     <footer
       style={{
-        backgroundColor: '#1A1A1A',
-        borderTop: '1px solid rgba(184,115,51,0.14)',
+        backgroundColor: '#2B2D31',
+        borderTop: '1px solid rgba(201,138,78,0.14)',
       }}
-      className="pt-20 pb-10 text-[#FAF7F2]/60"
+      className="pt-20 pb-10 text-[#F2EFE9]/60"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
         {/* ── Trust Row: Factory Compliance & Certifications ────────────────── */}
         <div 
           className="grid grid-cols-2 md:grid-cols-4 gap-6 pb-12 mb-16"
-          style={{ borderBottom: '1px solid rgba(184,115,51,0.1)' }}
+          style={{ borderBottom: '1px solid rgba(201,138,78,0.1)' }}
         >
           {[
             { name: 'WRAP COMPLIANT', desc: 'Social & Ethical Compliance' },
@@ -66,13 +66,13 @@ const Footer = () => {
           ].map((cert) => (
             <div 
               key={cert.name} 
-              className="flex flex-col items-start text-left p-4 rounded-sm border border-[#B87333]/10 bg-white/[0.01]"
-              style={{ borderLeft: '2px solid #B87333' }}
+              className="flex flex-col items-start text-left p-4 rounded-sm border border-[#C98A4E]/10 bg-white/[0.01]"
+              style={{ borderLeft: '2px solid #C98A4E' }}
             >
-              <span className="text-[10px] font-mono font-bold tracking-widest text-[#FAF7F2]">
+              <span className="text-[10px] font-mono font-bold tracking-widest text-[#F2EFE9]">
                 {cert.name}
               </span>
-              <span className="text-[8px] font-light tracking-wide text-[#FAF7F2]/40 mt-1 uppercase">
+              <span className="text-[8px] font-light tracking-wide text-[#F2EFE9]/40 mt-1 uppercase">
                 {cert.desc}
               </span>
             </div>
@@ -96,7 +96,7 @@ const Footer = () => {
 
             {/* Sub-description — updated copy */}
             <p className="text-xs font-light leading-relaxed max-w-xs tracking-wide"
-               style={{ color: 'rgba(250,247,242,0.5)' }}>
+               style={{ color: 'rgba(242,239,233,0.5)' }}>
               A company of Trade &amp; Freight Transit. Crafting premium apparel
               and bespoke merchandise that defines your brand.
             </p>
@@ -104,16 +104,16 @@ const Footer = () => {
             {/* Gold rule */}
             <div
               className="mt-8 w-8 h-px"
-              style={{ backgroundColor: '#B87333', opacity: 0.5 }}
+              style={{ backgroundColor: '#C98A4E', opacity: 0.5 }}
             />
 
             {/* Contact micro-block */}
             <div className="mt-6 space-y-1">
               <p className="text-[9px] tracking-[0.25em] uppercase font-bold"
-                 style={{ color: 'rgba(250,247,242,0.3)' }}>
+                 style={{ color: 'rgba(242,239,233,0.3)' }}>
                 Global Logistics
               </p>
-              <p className="font-mono text-[11px]" style={{ color: 'rgba(250,247,242,0.45)' }}>
+              <p className="font-mono text-[11px]" style={{ color: 'rgba(242,239,233,0.45)' }}>
                 +92 336 6666433  &nbsp;·&nbsp; +92 315 2262430
               </p>
             </div>
@@ -123,7 +123,7 @@ const Footer = () => {
           <div className="md:col-span-2">
             <h4 
               className="font-serif text-[9px] tracking-[0.3em] uppercase mb-6"
-              style={{ color: '#FAF7F2' }}
+              style={{ color: '#F2EFE9' }}
             >
               Collections
             </h4>
@@ -148,7 +148,7 @@ const Footer = () => {
           <div className="md:col-span-2">
             <h4
               className="font-serif text-[9px] tracking-[0.3em] uppercase mb-6"
-              style={{ color: '#FAF7F2' }}
+              style={{ color: '#F2EFE9' }}
             >
               Platform
             </h4>
@@ -183,7 +183,7 @@ const Footer = () => {
           <div className="md:col-span-2">
             <h4
               className="font-serif text-[9px] tracking-[0.3em] uppercase mb-6"
-              style={{ color: '#FAF7F2' }}
+              style={{ color: '#F2EFE9' }}
             >
               Connect
             </h4>
@@ -207,7 +207,7 @@ const Footer = () => {
           <div className="md:col-span-2 text-left">
             <h4
               className="font-serif text-[9px] tracking-[0.3em] uppercase mb-6"
-              style={{ color: '#FAF7F2' }}
+              style={{ color: '#F2EFE9' }}
             >
               Headquarters
             </h4>
@@ -216,12 +216,12 @@ const Footer = () => {
                 href="https://www.google.com/maps/search/?api=1&query=Office+C1/R3+1st+Floor+Al+Burhan+Circle+Block+E+North+Nazimabad+Karachi"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="block text-[11px] font-light leading-relaxed hover:text-[#B87333] transition-colors duration-200"
-                style={{ color: 'rgba(250,247,242,0.5)' }}
+                className="block text-[11px] font-light leading-relaxed hover:text-[#C98A4E] transition-colors duration-200"
+                style={{ color: 'rgba(242,239,233,0.5)' }}
               >
                 Office C1/R3 1st Floor Al Burhan Circle Block E North Nazimabad, Karachi
               </a>
-              <div className="rounded-lg overflow-hidden border border-[#B87333]/15 shadow-xl h-24 relative group cursor-pointer bg-[#161311]">
+              <div className="rounded-lg overflow-hidden border border-[#C98A4E]/15 shadow-xl h-24 relative group cursor-pointer bg-[#34363C]">
                 <iframe
                   title="Google Maps Location"
                   src="https://maps.google.com/maps?q=Al%20Burhan%20Circle%20Block%20E%20North%20Nazimabad,%20Karachi&t=&z=14&ie=UTF8&iwloc=&output=embed"
@@ -235,7 +235,7 @@ const Footer = () => {
                   href="https://www.google.com/maps/search/?api=1&query=Office+C1/R3+1st+Floor+Al+Burhan+Circle+Block+E+North+Nazimabad+Karachi"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="absolute inset-0 bg-[#1A1A1A]/85 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 text-[10px] font-bold text-[#B87333] tracking-widest"
+                  className="absolute inset-0 bg-[#2B2D31]/85 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 text-[10px] font-bold text-[#C98A4E] tracking-widest"
                 >
                   OPEN MAPS
                 </a>
@@ -249,12 +249,12 @@ const Footer = () => {
         {/* ── Bottom bar ─────────────────────────────────────────────────────── */}
         <div
           className="pt-8 flex flex-col md:flex-row justify-between items-center gap-4"
-          style={{ borderTop: '1px solid rgba(184,115,51,0.1)' }}
+          style={{ borderTop: '1px solid rgba(201,138,78,0.1)' }}
         >
           {/* Copyright — updated copy */}
           <p
             className="text-[9px] tracking-[0.2em] uppercase font-light"
-            style={{ color: 'rgba(250,247,242,0.3)' }}
+            style={{ color: 'rgba(242,239,233,0.3)' }}
           >
             &copy; 2026 GREY TEXTILE &amp; MERCHANDISING. ALL RIGHTS RESERVED.
           </p>
@@ -263,14 +263,14 @@ const Footer = () => {
           <div className="flex items-center gap-6">
             <a
               href="#"
-              className="text-[9px] tracking-[0.2em] uppercase font-light text-[#FAF7F2]/30 hover:text-[#B87333] transition-colors duration-200"
+              className="text-[9px] tracking-[0.2em] uppercase font-light text-[#F2EFE9]/30 hover:text-[#C98A4E] transition-colors duration-200"
             >
               Privacy
             </a>
-            <span style={{ color: 'rgba(184,115,51,0.3)', fontSize: '8px' }}>·</span>
+            <span style={{ color: 'rgba(201,138,78,0.3)', fontSize: '8px' }}>·</span>
             <a
               href="#"
-              className="text-[9px] tracking-[0.2em] uppercase font-light text-[#FAF7F2]/30 hover:text-[#B87333] transition-colors duration-200"
+              className="text-[9px] tracking-[0.2em] uppercase font-light text-[#F2EFE9]/30 hover:text-[#C98A4E] transition-colors duration-200"
             >
               Terms
             </a>

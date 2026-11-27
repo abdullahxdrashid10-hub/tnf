@@ -8,11 +8,11 @@ export default {
     extend: {
 colors: {
   theme: {
-    bg: '#1A1A1A',       // Matte Black (Hero, Features strip, Footer)
-    card: '#FAF7F2',     // Cream canvas background for content sections
-    textLight: '#FAF7F2',// Cream text for dark sections
-    textDark: '#1A1A1A', // Dark text for light sections
-    copper: '#B87333',   // True Copper accent metallic tone
+    bg: '#2B2D31',       // Matte Black (Hero, Features strip, Footer)
+    card: '#F2EFE9',     // Cream canvas background for content sections
+    textLight: '#F2EFE9',// Cream text for dark sections
+    textDark: '#2B2D31', // Dark text for light sections
+    copper: '#C98A4E',   // True Copper accent metallic tone
   }
 }
 

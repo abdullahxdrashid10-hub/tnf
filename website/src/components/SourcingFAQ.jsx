@@ -29,24 +29,24 @@ const SourcingFAQ = () => {
   };
 
   return (
-    <section id="faq" className="py-28 bg-[#1A1A1A] px-6 border-t border-[#B87333]/5 relative overflow-hidden">
+    <section id="faq" className="py-28 bg-[#2B2D31] px-6 border-t border-[#C98A4E]/5 relative overflow-hidden">
       {/* Background Accent glow */}
       <div 
         className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] rounded-full blur-[160px] pointer-events-none opacity-[0.03]"
-        style={{ background: 'radial-gradient(circle, #B87333 0%, transparent 70%)' }}
+        style={{ background: 'radial-gradient(circle, #C98A4E 0%, transparent 70%)' }}
       />
 
       <div className="max-w-4xl mx-auto relative z-10">
         
         {/* Section Title */}
         <div className="text-center mb-20">
-          <span className="text-[#B87333] text-[10px] font-semibold tracking-[0.35em] uppercase mb-4 block">
+          <span className="text-[#C98A4E] text-[10px] font-semibold tracking-[0.35em] uppercase mb-4 block">
             Procurement FAQ
           </span>
-          <h2 className="text-3xl sm:text-4xl font-serif text-[#FAF7F2] tracking-wide mb-4">
+          <h2 className="text-3xl sm:text-4xl font-serif text-[#F2EFE9] tracking-wide mb-4">
             B2B Sourcing Guide
           </h2>
-          <div className="w-12 h-[1px] bg-[#B87333] mx-auto mt-6" />
+          <div className="w-12 h-[1px] bg-[#C98A4E] mx-auto mt-6" />
         </div>
 
         {/* Accordions */}
@@ -56,19 +56,19 @@ const SourcingFAQ = () => {
             return (
               <div 
                 key={i} 
-                className="border border-[#B87333]/10 bg-white/[0.01] rounded-sm transition-all duration-300 hover:border-[#B87333]/25"
+                className="border border-[#C98A4E]/10 bg-white/[0.01] rounded-sm transition-all duration-300 hover:border-[#C98A4E]/25"
               >
                 <button
                   onClick={() => toggle(i)}
                   className="w-full flex items-center justify-between p-6 text-left focus:outline-none cursor-pointer group"
                 >
-                  <span className="text-sm font-medium tracking-wide text-[#FAF7F2] group-hover:text-[#B87333] transition-colors duration-200">
+                  <span className="text-sm font-medium tracking-wide text-[#F2EFE9] group-hover:text-[#C98A4E] transition-colors duration-200">
                     {faq.question}
                   </span>
                   <span 
                     className="text-xs transition-transform duration-300 font-light"
                     style={{ 
-                      color: isOpen ? '#B87333' : 'rgba(250,247,242,0.4)',
+                      color: isOpen ? '#C98A4E' : 'rgba(242,239,233,0.4)',
                       transform: isOpen ? 'rotate(45deg)' : 'rotate(0deg)'
                     }}
                   >
@@ -86,7 +86,7 @@ const SourcingFAQ = () => {
                       className="overflow-hidden"
                     >
                       <div 
-                        className="px-6 pb-6 text-xs leading-relaxed text-[#FAF7F2]/50 font-light tracking-wide border-t border-[#B87333]/5 pt-4"
+                        className="px-6 pb-6 text-xs leading-relaxed text-[#F2EFE9]/50 font-light tracking-wide border-t border-[#C98A4E]/5 pt-4"
                       >
                         {faq.answer}
                       </div>

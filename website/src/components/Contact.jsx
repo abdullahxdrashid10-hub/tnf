@@ -16,13 +16,13 @@ const INQUIRY_TYPES = [
 // ─── Volume tier logic — preserved exactly from original ──────────────────────
 // ─── Shared premium field class string ────────────────────────────────────────
 const fieldBase =
-  'w-full bg-[#1E1A18]/50 border border-[#B87333]/15 rounded-lg px-4 py-3.5 text-[#FAF7F2] ' +
-  'text-sm font-light placeholder-[#FAF7F2]/20 outline-none ' +
-  'transition-all duration-300 focus:border-[#B87333]/60 focus:bg-[#1E1A18]/80 ' +
-  'focus:ring-1 focus:ring-[#B87333]/30';
+  'w-full bg-[#292B30]/50 border border-[#C98A4E]/15 rounded-lg px-4 py-3.5 text-[#F2EFE9] ' +
+  'text-sm font-light placeholder-[#F2EFE9]/20 outline-none ' +
+  'transition-all duration-300 focus:border-[#C98A4E]/60 focus:bg-[#292B30]/80 ' +
+  'focus:ring-1 focus:ring-[#C98A4E]/30';
 
 const labelBase =
-  'block text-[9px] uppercase tracking-[0.25em] font-bold text-[#FAF7F2]/45 mb-2 font-mono';
+  'block text-[9px] uppercase tracking-[0.25em] font-bold text-[#F2EFE9]/45 mb-2 font-mono';
 
 // ─── Framer variants ──────────────────────────────────────────────────────────
 const panelVariants = {
@@ -63,14 +63,14 @@ const Contact = () => {
   return (
     <section
       id="contact"
-      className="py-32 bg-[#100D0B] relative selection:bg-[#B87333]/30 overflow-hidden"
+      className="py-32 bg-[#2B2D31] relative selection:bg-[#C98A4E]/30 overflow-hidden"
     >
       {/* ── Ambient structural lines ────────────────────────────────────────── */}
       <div className="absolute inset-0 pointer-events-none" aria-hidden="true">
         <div className="w-full h-full opacity-[0.02] flex justify-around max-w-7xl mx-auto px-8">
-          <div className="w-[1px] h-full bg-[#FAF7F2]" />
-          <div className="w-[1px] h-full bg-[#FAF7F2]" />
-          <div className="w-[1px] h-full bg-[#FAF7F2]" />
+          <div className="w-[1px] h-full bg-[#F2EFE9]" />
+          <div className="w-[1px] h-full bg-[#F2EFE9]" />
+          <div className="w-[1px] h-full bg-[#F2EFE9]" />
         </div>
       </div>
 
@@ -78,7 +78,7 @@ const Contact = () => {
       <div
         className="absolute right-0 top-1/2 -translate-y-1/2 w-[600px] h-[600px] rounded-full pointer-events-none"
         style={{
-          background: 'radial-gradient(circle, rgba(184,115,51,0.03) 0%, transparent 70%)',
+          background: 'radial-gradient(circle, rgba(201,138,78,0.03) 0%, transparent 70%)',
         }}
         aria-hidden="true"
       />
@@ -95,20 +95,20 @@ const Contact = () => {
             className="flex flex-col justify-center"
           >
             {/* Section eyebrow */}
-            <span className="text-[#B87333] font-semibold tracking-[0.35em] uppercase text-[9px] mb-5 block">
+            <span className="text-[#C98A4E] font-semibold tracking-[0.35em] uppercase text-[9px] mb-5 block">
               Global Inquiry Concierge
             </span>
 
             {/* Headline */}
-            <h2 className="text-4xl md:text-5xl font-serif text-[#FAF7F2] mb-8 leading-[1.2] tracking-wide">
+            <h2 className="text-4xl md:text-5xl font-serif text-[#F2EFE9] mb-8 leading-[1.2] tracking-wide">
               Your Brand, Your Designs,{' '}
               <br />
-              <span className="italic font-light text-[#FAF7F2]/70">
+              <span className="italic font-light text-[#F2EFE9]/70">
                 Our Manufacturing.
               </span>
             </h2>
 
-            <p className="text-[#FAF7F2]/50 font-light text-sm mb-14 max-w-md leading-relaxed tracking-wide">
+            <p className="text-[#F2EFE9]/50 font-light text-sm mb-14 max-w-md leading-relaxed tracking-wide">
               Step into a framework where industrial capacity meets premium textile
               art. We build scalable contracts with precise quality controls for
               operations demanding absolute elite standards.
@@ -118,12 +118,12 @@ const Contact = () => {
             <div className="space-y-8">
               <div
                 className="pb-6 group cursor-default"
-                style={{ borderBottom: '1px solid rgba(184,115,51,0.1)' }}
+                style={{ borderBottom: '1px solid rgba(201,138,78,0.1)' }}
               >
-                <h3 className="text-[#FAF7F2] group-hover:text-[#B87333] font-serif font-medium text-base mb-2 tracking-wide transition-colors duration-300">
+                <h3 className="text-[#F2EFE9] group-hover:text-[#C98A4E] font-serif font-medium text-base mb-2 tracking-wide transition-colors duration-300">
                   Global Logistics Desks
                 </h3>
-                <p className="text-[#FAF7F2]/45 font-mono text-xs leading-relaxed tracking-widest mb-4">
+                <p className="text-[#F2EFE9]/45 font-mono text-xs leading-relaxed tracking-widest mb-4">
                   +92 336 6666433
                   <br />
                   +92 315 2262430
@@ -143,12 +143,12 @@ const Contact = () => {
 
               <div
                 className="pb-6 group cursor-default"
-                style={{ borderBottom: '1px solid rgba(184,115,51,0.1)' }}
+                style={{ borderBottom: '1px solid rgba(201,138,78,0.1)' }}
               >
-                <h3 className="text-[#FAF7F2] group-hover:text-[#B87333] font-serif font-medium text-base mb-2 tracking-wide transition-colors duration-300">
+                <h3 className="text-[#F2EFE9] group-hover:text-[#C98A4E] font-serif font-medium text-base mb-2 tracking-wide transition-colors duration-300">
                   Headquarter Coordinates
                 </h3>
-                <p className="text-[#FAF7F2]/45 font-light text-xs leading-relaxed max-w-xs tracking-wide">
+                <p className="text-[#F2EFE9]/45 font-light text-xs leading-relaxed max-w-xs tracking-wide">
                   Office C1/R3 1st Floor Al Burhan Circle
                   <br />
                   Block E North Nazimabad, Karachi
@@ -157,7 +157,7 @@ const Contact = () => {
 
               {/* Inquiry type legend — visual cue of what portal handles */}
               <div className="pt-2">
-                <p className="text-[9px] uppercase tracking-[0.28em] text-[#FAF7F2]/30 mb-4 font-bold">
+                <p className="text-[9px] uppercase tracking-[0.28em] text-[#F2EFE9]/30 mb-4 font-bold">
                   We Handle
                 </p>
                 <div className="flex flex-wrap gap-2">
@@ -166,9 +166,9 @@ const Contact = () => {
                       key={t.value}
                       className="text-[9px] tracking-[0.14em] font-light px-3 py-1"
                       style={{
-                        color: '#FAF7F2',
+                        color: '#F2EFE9',
                         opacity: 0.45,
-                        border: '1px solid rgba(184,115,51,0.18)',
+                        border: '1px solid rgba(201,138,78,0.18)',
                       }}
                     >
                       {t.label.toUpperCase()}
@@ -185,21 +185,21 @@ const Contact = () => {
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true }}
-            className="bg-[#161311] border border-[#B87333]/15 rounded-2xl p-8 sm:p-12 text-left shadow-2xl shadow-black/60 relative"
+            className="bg-[#34363C] border border-[#C98A4E]/15 rounded-2xl p-8 sm:p-12 text-left shadow-2xl shadow-black/60 relative"
           >
             {/* Panel header */}
             <div className="mb-10">
-              <span className="text-[#B87333] text-[9px] font-bold tracking-[0.3em] uppercase block mb-1">
+              <span className="text-[#C98A4E] text-[9px] font-bold tracking-[0.3em] uppercase block mb-1">
                 SECURE CONCIERGE GATEWAY
               </span>
-              <h3 className="text-2xl font-serif text-[#FAF7F2] mb-2 tracking-wide">
+              <h3 className="text-2xl font-serif text-[#F2EFE9] mb-2 tracking-wide">
                 Initiate an Inquiry
               </h3>
-              <p className="text-[11px] text-[#FAF7F2]/40 font-light tracking-wide leading-relaxed">
+              <p className="text-[11px] text-[#F2EFE9]/40 font-light tracking-wide leading-relaxed">
                 Complete the configuration below. Our corporate desks will initialize contact within 24 business hours.
               </p>
               {/* Gold rule */}
-              <div className="mt-5 w-12 h-[1px]" style={{ backgroundColor: '#B87333', opacity: 0.5 }} />
+              <div className="mt-5 w-12 h-[1px]" style={{ backgroundColor: '#C98A4E', opacity: 0.5 }} />
             </div>
 
             <form className="space-y-6" onSubmit={handleSubmit} noValidate>
@@ -241,20 +241,20 @@ const Contact = () => {
                       value={inquiryType}
                       onChange={(e) => setInquiryType(e.target.value)}
                       className={`${fieldBase} appearance-none cursor-pointer pr-10`}
-                      style={{ color: inquiryType ? '#FAF7F2' : 'rgba(250,247,242,0.25)' }}
+                      style={{ color: inquiryType ? '#F2EFE9' : 'rgba(242,239,233,0.25)' }}
                     >
                       {INQUIRY_TYPES.map((t) => (
                         <option
                           key={t.value}
                           value={t.value}
-                          className="bg-[#161311] text-[#FAF7F2]"
+                          className="bg-[#34363C] text-[#F2EFE9]"
                         >
                           {t.label}
                         </option>
                       ))}
                     </select>
                     {/* Dropdown chevron */}
-                    <span className="absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none text-[#B87333] opacity-60 text-xs">
+                    <span className="absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none text-[#C98A4E] opacity-60 text-xs">
                       ▼
                     </span>
                   </div>
@@ -269,11 +269,11 @@ const Contact = () => {
                       onChange={(e) => setSelectedCollection(e.target.value)}
                       className={`${fieldBase} appearance-none cursor-pointer pr-10`}
                     >
-                      <option value="apparel"      className="bg-[#161311] text-[#FAF7F2]">Apparel Collection Range</option>
-                      <option value="uniforms"     className="bg-[#161311] text-[#FAF7F2]">Uniform &amp; Workwear Division</option>
-                      <option value="sportswear"   className="bg-[#161311] text-[#FAF7F2]">Sportswear &amp; Performance Line</option>
+                      <option value="apparel"      className="bg-[#34363C] text-[#F2EFE9]">Apparel Collection Range</option>
+                      <option value="uniforms"     className="bg-[#34363C] text-[#F2EFE9]">Uniform &amp; Workwear Division</option>
+                      <option value="sportswear"   className="bg-[#34363C] text-[#F2EFE9]">Sportswear &amp; Performance Line</option>
                     </select>
-                    <span className="absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none text-[#B87333] opacity-60 text-xs">
+                    <span className="absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none text-[#C98A4E] opacity-60 text-xs">
                       ▼
                     </span>
                   </div>
@@ -295,13 +295,13 @@ const Contact = () => {
               {/* ── CTA Button with Framer Motion ────────────────────────────── */}
               <motion.button
                 type="submit"
-                whileHover={{ scale: 1.01, boxShadow: '0 0 20px rgba(184,115,51,0.2)' }}
+                whileHover={{ scale: 1.01, boxShadow: '0 0 20px rgba(201,138,78,0.2)' }}
                 whileTap={{ scale: 0.99 }}
                 transition={{ duration: 0.2, ease: 'easeOut' }}
                 className="w-full py-4 rounded-lg font-serif text-[10px] font-bold tracking-[0.25em] uppercase mt-4 transition-colors duration-200"
                 style={{
-                  backgroundColor: '#B87333',
-                  color: '#1A1A1A',
+                  backgroundColor: '#C98A4E',
+                  color: '#1E2024',
                   cursor: 'pointer',
                   border: 'none',
                 }}
@@ -316,7 +316,7 @@ const Contact = () => {
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0 }}
                   className="text-center text-[10px] tracking-widest font-light mt-4"
-                  style={{ color: '#B87333', opacity: 0.8 }}
+                  style={{ color: '#C98A4E', opacity: 0.8 }}
                 >
                   Our concierge team will contact you within 24 business hours.
                 </motion.p>

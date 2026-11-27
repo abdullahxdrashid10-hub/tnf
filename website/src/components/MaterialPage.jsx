@@ -125,8 +125,8 @@ const MaterialPage = () => {
   const subCategoriesInCollection = [...new Set(activeItems.map((item) => item.subCategory))];
 
   return (
-    <section className="min-h-screen py-32 px-6 text-left selection:bg-[#B87333]/30"
-             style={{ backgroundColor: '#1A1A1A' }}>
+    <section className="min-h-screen py-32 px-6 text-left selection:bg-[#C98A4E]/30"
+             style={{ backgroundColor: '#2B2D31' }}>
       <div className="max-w-6xl mx-auto">
 
         {/* ── Back link ─────────────────────────────────────────────────────── */}
@@ -134,30 +134,30 @@ const MaterialPage = () => {
           <Link
             to="/"
             className="text-[10px] uppercase tracking-[0.25em] font-bold transition-colors duration-200"
-            style={{ color: '#B87333' }}
-            onMouseEnter={(e) => { e.currentTarget.style.color = '#FAF7F2'; }}
-            onMouseLeave={(e) => { e.currentTarget.style.color = '#B87333'; }}
+            style={{ color: '#C98A4E' }}
+            onMouseEnter={(e) => { e.currentTarget.style.color = '#F2EFE9'; }}
+            onMouseLeave={(e) => { e.currentTarget.style.color = '#C98A4E'; }}
           >
             ← Return to Showroom
           </Link>
         </div>
 
         {/* ── Page header ───────────────────────────────────────────────────── */}
-        <div className="pb-6 mb-16" style={{ borderBottom: '1px solid rgba(184,115,51,0.15)' }}>
+        <div className="pb-6 mb-16" style={{ borderBottom: '1px solid rgba(201,138,78,0.15)' }}>
           <span
             className="text-[10px] font-semibold tracking-[0.35em] uppercase mb-2 block"
-            style={{ color: '#B87333' }}
+            style={{ color: '#C98A4E' }}
           >
             Manufacturing Line Index
           </span>
           <h1
             className="text-4xl font-serif tracking-wide capitalize"
-            style={{ color: '#FAF7F2' }}
+            style={{ color: '#F2EFE9' }}
           >
             {targetCategory} Collection
           </h1>
-          <div className="mt-4 w-10 h-px" style={{ backgroundColor: '#B87333', opacity: 0.5 }} />
-          <p className="mt-3 text-xs font-light" style={{ color: '#FAF7F2', opacity: 0.35 }}>
+          <div className="mt-4 w-10 h-px" style={{ backgroundColor: '#C98A4E', opacity: 0.5 }} />
+          <p className="mt-3 text-xs font-light" style={{ color: '#F2EFE9', opacity: 0.35 }}>
             {activeItems.length} items &nbsp;·&nbsp; bulk procurement &amp; custom branding available
           </p>
         </div>
@@ -169,8 +169,8 @@ const MaterialPage = () => {
             <h2
               className="text-xs tracking-[0.25em] uppercase font-bold mb-8 pl-4"
               style={{
-                color: '#B87333',
-                borderLeft: '2px solid #B87333',
+                color: '#C98A4E',
+                borderLeft: '2px solid #C98A4E',
               }}
             >
               {subCatName}
@@ -222,21 +222,21 @@ const ProductCard = ({ product }) => {
       transition={{ duration: 0.22 }}
       className="group relative flex flex-col min-h-[420px]"
       style={{
-        backgroundColor: '#151515',
-        border: '1px solid rgba(184,115,51,0.1)',
+        backgroundColor: '#25272B',
+        border: '1px solid rgba(201,138,78,0.1)',
       }}
       onMouseEnter={(e) => {
-        e.currentTarget.style.borderColor = 'rgba(184,115,51,0.38)';
+        e.currentTarget.style.borderColor = 'rgba(201,138,78,0.38)';
       }}
       onMouseLeave={(e) => {
-        e.currentTarget.style.borderColor = 'rgba(184,115,51,0.1)';
+        e.currentTarget.style.borderColor = 'rgba(201,138,78,0.1)';
       }}
     >
       {/* ── Product image ───────────────────────────────────────────────────── */}
       {product.image && (
         <div
           className="relative overflow-hidden flex items-center justify-center"
-          style={{ aspectRatio: '4/3', backgroundColor: '#1E1E1E', borderBottom: '1px solid rgba(184,115,51,0.06)' }}
+          style={{ aspectRatio: '4/3', backgroundColor: '#292B30', borderBottom: '1px solid rgba(201,138,78,0.06)' }}
         >
           {(() => {
             const colorImg = getProductColorImage(product, selectedColor);
@@ -255,12 +255,12 @@ const ProductCard = ({ product }) => {
             }
             
             return (
-              <div className="w-full h-full flex flex-col items-center justify-center p-4 text-center bg-[#121212]">
-                <span className="text-[20px] mb-1.5 text-[#B87333]/40 font-mono">▧</span>
-                <span className="text-[10px] tracking-[0.25em] font-semibold text-[#FAF7F2]/70 uppercase">
+              <div className="w-full h-full flex flex-col items-center justify-center p-4 text-center bg-[#292B30]">
+                <span className="text-[20px] mb-1.5 text-[#C98A4E]/40 font-mono">▧</span>
+                <span className="text-[10px] tracking-[0.25em] font-semibold text-[#F2EFE9]/70 uppercase">
                   {selectedColor}
                 </span>
-                <span className="text-[7.5px] tracking-[0.18em] font-light text-[#B87333]/80 uppercase mt-1">
+                <span className="text-[7.5px] tracking-[0.18em] font-light text-[#C98A4E]/80 uppercase mt-1">
                   IMAGE COMING SOON
                 </span>
               </div>
@@ -275,9 +275,9 @@ const ProductCard = ({ product }) => {
           <span
             className="absolute bottom-3 left-3 text-[8px] tracking-[0.22em] font-light px-2 py-0.5"
             style={{
-              color: '#FAF7F2',
-              backgroundColor: 'rgba(17,17,17,0.82)',
-              border: '1px solid rgba(184,115,51,0.22)',
+              color: '#F2EFE9',
+              backgroundColor: 'rgba(32,34,38,0.82)',
+              border: '1px solid rgba(201,138,78,0.22)',
             }}
           >
             {product.subCategory.toUpperCase()}
@@ -286,9 +286,9 @@ const ProductCard = ({ product }) => {
           <span
             className="absolute top-3 right-3 text-[7px] tracking-[0.2em] font-bold px-2 py-0.5"
             style={{
-              color: '#B87333',
-              backgroundColor: 'rgba(17,17,17,0.78)',
-              border: '1px solid rgba(184,115,51,0.25)',
+              color: '#C98A4E',
+              backgroundColor: 'rgba(32,34,38,0.78)',
+              border: '1px solid rgba(201,138,78,0.25)',
             }}
           >
             PREMIUM
@@ -303,16 +303,16 @@ const ProductCard = ({ product }) => {
         <div className="flex justify-between items-baseline mb-2">
           <span
             className="text-[8px] tracking-[0.28em] font-bold uppercase"
-            style={{ color: 'rgba(184,115,51,0.6)' }}
+            style={{ color: 'rgba(201,138,78,0.6)' }}
           >
             Premium Selection
           </span>
           <span
             className="text-[8px] font-mono uppercase tracking-widest px-1.5 py-0.5"
             style={{
-              color: 'rgba(250,247,242,0.38)',
-              backgroundColor: 'rgba(250,247,242,0.04)',
-              border: '1px solid rgba(250,247,242,0.08)',
+              color: 'rgba(242,239,233,0.38)',
+              backgroundColor: 'rgba(242,239,233,0.04)',
+              border: '1px solid rgba(242,239,233,0.08)',
             }}
           >
             {selectedColor}
@@ -322,38 +322,38 @@ const ProductCard = ({ product }) => {
         {/* Product name */}
         <h3
           className="font-serif text-base tracking-wide mb-1 transition-colors duration-300"
-          style={{ color: '#FAF7F2' }}
-          onMouseEnter={(e) => { e.currentTarget.style.color = '#B87333'; }}
-          onMouseLeave={(e) => { e.currentTarget.style.color = '#FAF7F2'; }}
+          style={{ color: '#F2EFE9' }}
+          onMouseEnter={(e) => { e.currentTarget.style.color = '#C98A4E'; }}
+          onMouseLeave={(e) => { e.currentTarget.style.color = '#F2EFE9'; }}
         >
           {product.name}
         </h3>
 
         {/* MOQ Tag */}
-        <p className="text-[10px] font-mono tracking-wider mb-3" style={{ color: '#B87333' }}>
-          MOQ: <span style={{ color: '#FAF7F2', opacity: 0.85 }}>{GLOBAL_MOQ} units</span>
+        <p className="text-[10px] font-mono tracking-wider mb-3" style={{ color: '#C98A4E' }}>
+          MOQ: <span style={{ color: '#F2EFE9', opacity: 0.85 }}>{GLOBAL_MOQ} units</span>
         </p>
 
         {/* Description */}
         <p
           className="text-[11px] font-light leading-relaxed tracking-wide antialiased mb-3 text-left"
-          style={{ color: 'rgba(250,247,242,0.45)' }}
+          style={{ color: 'rgba(242,239,233,0.45)' }}
         >
           Premium wholesale customizable {product.name.toLowerCase()} production layout
           tailored for commercial B2B batch deployments.
         </p>
-        <div className="grid grid-cols-2 gap-x-3 gap-y-2 pt-2.5 border-t border-[#B87333]/15 mt-2.5 mb-4 text-[8px] font-mono text-[#FAF7F2]/40 uppercase tracking-wider text-left">
+        <div className="grid grid-cols-2 gap-x-3 gap-y-2 pt-2.5 border-t border-[#C98A4E]/15 mt-2.5 mb-4 text-[8px] font-mono text-[#F2EFE9]/40 uppercase tracking-wider text-left">
           <div>
-            <span className="text-[#B87333]">Specs:</span> Premium Weave
+            <span className="text-[#C98A4E]">Specs:</span> Premium Weave
           </div>
           <div>
-            <span className="text-[#B87333]">Weight:</span> 180 - 280 GSM
+            <span className="text-[#C98A4E]">Weight:</span> 180 - 280 GSM
           </div>
           <div>
-            <span className="text-[#B87333]">Lead Time:</span> 15-25 Days
+            <span className="text-[#C98A4E]">Lead Time:</span> 15-25 Days
           </div>
           <div>
-            <span className="text-[#B87333]">Methods:</span> Sublimation / Embroidered
+            <span className="text-[#C98A4E]">Methods:</span> Sublimation / Embroidered
           </div>
         </div>
 
@@ -361,7 +361,7 @@ const ProductCard = ({ product }) => {
         <div className="mb-4">
           <span
             className="text-[8px] uppercase tracking-widest font-bold block mb-2"
-            style={{ color: 'rgba(250,247,242,0.28)' }}
+            style={{ color: 'rgba(242,239,233,0.28)' }}
           >
             Configure Color Finish
           </span>
@@ -382,12 +382,12 @@ const ProductCard = ({ product }) => {
                     borderRadius:    '50%',
                     backgroundColor: getSwatchColor(colorName),
                     border:          isSel
-                      ? '2px solid #B87333'
+                      ? '2px solid #C98A4E'
                       : '2px solid rgba(255,255,255,0.1)',
                     cursor:    'pointer',
                     outline:   'none',
                     transform: isSel ? 'scale(1.3)' : 'scale(1)',
-                    boxShadow: isSel ? '0 0 0 2px rgba(184,115,51,0.3)' : 'none',
+                    boxShadow: isSel ? '0 0 0 2px rgba(201,138,78,0.3)' : 'none',
                     transition: 'transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease',
                   }}
                 />
@@ -396,7 +396,7 @@ const ProductCard = ({ product }) => {
           </div>
 
           {/* Selected color label */}
-          <p className="text-[9px] font-light tracking-wider" style={{ color: '#B87333', opacity: 0.8 }}>
+          <p className="text-[9px] font-light tracking-wider" style={{ color: '#C98A4E', opacity: 0.8 }}>
             {selectedColor}
           </p>
         </div>
@@ -404,7 +404,7 @@ const ProductCard = ({ product }) => {
         {/* ── CTA buttons ───────────────────────────────────────────────────── */}
         <div
           className="mt-auto pt-4 flex flex-col gap-2"
-          style={{ borderTop: '1px solid rgba(184,115,51,0.08)' }}
+          style={{ borderTop: '1px solid rgba(201,138,78,0.08)' }}
         >
 
 
@@ -412,16 +412,16 @@ const ProductCard = ({ product }) => {
           <motion.button
             type="button"
             onClick={handleAddToCart}
-            whileHover={!addedFlash ? { backgroundColor: 'rgba(184,115,51,0.14)', borderColor: '#B87333' } : {}}
+            whileHover={!addedFlash ? { backgroundColor: 'rgba(201,138,78,0.14)', borderColor: '#C98A4E' } : {}}
             whileTap={{ scale: 0.97 }}
             transition={{ duration: 0.18 }}
             className="w-full py-2.5 text-[10px] font-semibold tracking-[0.2em] uppercase"
             style={{
-              backgroundColor: addedFlash ? '#B87333'              : 'transparent',
-              color:           addedFlash ? '#1A1A1A'              : '#B87333',
+              backgroundColor: addedFlash ? '#C98A4E'              : 'transparent',
+              color:           addedFlash ? '#1E2024'              : '#C98A4E',
               border:          addedFlash
-                ? '1px solid #B87333'
-                : '1px solid rgba(184,115,51,0.4)',
+                ? '1px solid #C98A4E'
+                : '1px solid rgba(201,138,78,0.4)',
               cursor:     'pointer',
               transition: 'background-color 0.28s ease, color 0.28s ease, border-color 0.28s ease',
             }}
@@ -434,7 +434,7 @@ const ProductCard = ({ product }) => {
       {/* Gold border glow on hover */}
       <div
         className="pointer-events-none absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500"
-        style={{ border: '1px solid rgba(184,115,51,0.38)' }}
+        style={{ border: '1px solid rgba(201,138,78,0.38)' }}
       />
     </motion.div>
   );

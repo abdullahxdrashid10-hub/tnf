@@ -108,7 +108,7 @@ const Navbar = () => {
       initial={{ opacity: 0, y: -20 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.8, ease: 'easeOut' }}
-      className="fixed top-0 left-0 w-full z-50 bg-[#1A1A1A]/95 backdrop-blur-md border-b border-[#B87333]/10 px-4 sm:px-6 py-5 sm:py-6"
+      className="fixed top-0 left-0 w-full z-50 bg-[#2B2D31]/95 backdrop-blur-md border-b border-[#C98A4E]/10 px-4 sm:px-6 py-5 sm:py-6"
     >
       {/* PINS ITEMS TO FAR EDGES VIA JUSTIFY-BETWEEN */}
       <div className="max-w-7xl mx-auto flex justify-between items-center w-full">
@@ -123,7 +123,7 @@ const Navbar = () => {
             alt="Grey Textile & Merchandising Logo"
             className="h-16 sm:h-20 w-auto object-contain mix-blend-screen contrast-125 brightness-110 block shrink-0"
           />
-          <span className="text-[#FAF7F2] font-serif text-[10px] sm:text-xs tracking-[0.25em] uppercase font-semibold border-l border-[#B87333]/30 pl-4 h-5 flex items-center transition-colors duration-300 group-hover:text-[#B87333]">
+          <span className="text-[#F2EFE9] font-serif text-[10px] sm:text-xs tracking-[0.25em] uppercase font-semibold border-l border-[#C98A4E]/30 pl-4 h-5 flex items-center transition-colors duration-300 group-hover:text-[#C98A4E]">
             Grey Textile &amp; Merchandising
           </span>
         </div>
@@ -138,8 +138,8 @@ const Navbar = () => {
                   <a
                     href={link.path}
                     download
-                    className="text-[10px] uppercase tracking-[0.2em] hover:text-[#B87333] transition-colors block font-semibold"
-                    style={{ color: 'rgba(250, 247, 242, 0.7)' }}
+                    className="text-[10px] uppercase tracking-[0.2em] hover:text-[#C98A4E] transition-colors block font-semibold"
+                    style={{ color: 'rgba(242, 239, 233, 0.7)' }}
                   >
                     {link.name}
                   </a>
@@ -152,13 +152,13 @@ const Navbar = () => {
                   href={link.path}
                   onClick={(e) => handleNavClick(e, link)}
                   className="text-[10px] uppercase tracking-[0.2em] transition-colors block font-semibold"
-                  style={{ color: isActive ? '#B87333' : 'rgba(250, 247, 242, 0.7)' }}
+                  style={{ color: isActive ? '#C98A4E' : 'rgba(242, 239, 233, 0.7)' }}
                 >
                   {link.name}
                   {isActive && (
                     <motion.div 
                       layoutId="activeUnderline"
-                      className="absolute bottom-0 left-0 right-0 h-[2px] bg-[#B87333]"
+                      className="absolute bottom-0 left-0 right-0 h-[2px] bg-[#C98A4E]"
                       transition={{ type: 'spring', stiffness: 300, damping: 30 }}
                     />
                   )}
@@ -170,7 +170,7 @@ const Navbar = () => {
           {/* Checkout Panel CTA Item */}
           <motion.button 
             onClick={handleQuote}
-            className="relative p-2 text-[#FAF7F2]/70 hover:text-[#B87333] transition-colors cursor-pointer flex items-center gap-1.5 ml-2 bg-transparent border-none outline-none"
+            className="relative p-2 text-[#F2EFE9]/70 hover:text-[#C98A4E] transition-colors cursor-pointer flex items-center gap-1.5 ml-2 bg-transparent border-none outline-none"
             title="View Inquiry Cart"
             whileHover={{ scale: 1.02 }}
             whileTap={{ scale: 0.98 }}
@@ -187,7 +187,7 @@ const Navbar = () => {
                   animate={badgeControls}
                   initial={{ scale: 0, opacity: 0 }}
                   exit={{ scale: 0, opacity: 0 }}
-                  className="absolute -top-1 -right-2 bg-[#B87333] text-[#1A1A1A] font-mono text-[9px] font-bold w-4 h-4 rounded-full flex items-center justify-center shadow-md shadow-black/40"
+                  className="absolute -top-1 -right-2 bg-[#C98A4E] text-[#1E2024] font-mono text-[9px] font-bold w-4 h-4 rounded-full flex items-center justify-center shadow-md shadow-black/40"
                 >
                   {displayCount}
                 </motion.span>
@@ -198,7 +198,7 @@ const Navbar = () => {
           {/* Header Action Button */}
           <motion.a 
             onClick={() => navigate('/checkout')}
-            className="ml-2 px-5 py-2.5 bg-[#B87333] text-[#1A1A1A] text-[10px] font-bold tracking-[0.15em] uppercase rounded-sm shadow-lg cursor-pointer select-none"
+            className="ml-2 px-5 py-2.5 bg-[#C98A4E] text-[#1E2024] text-[10px] font-bold tracking-[0.15em] uppercase rounded-sm shadow-lg cursor-pointer select-none"
             whileHover={{ backgroundColor: '#A06228', scale: 1.02 }}
             whileTap={{ scale: 0.97 }}
             transition={{ duration: 0.18 }}
@@ -209,18 +209,18 @@ const Navbar = () => {
 
         {/* Mobile View Row Control Layer */}
         <div className="flex lg:hidden items-center gap-4">
-          <div onClick={handleQuote} className="text-[#FAF7F2]/80 relative p-1 cursor-pointer">
+          <div onClick={handleQuote} className="text-[#F2EFE9]/80 relative p-1 cursor-pointer">
             <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.8" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
             </svg>
             {liveCount > 0 && (
-              <span className="absolute -top-1 -right-1 bg-[#B87333] text-[#1A1A1A] font-mono text-[8px] font-bold w-3.5 h-3.5 rounded-full flex items-center justify-center">
+              <span className="absolute -top-1 -right-1 bg-[#C98A4E] text-[#1E2024] font-mono text-[8px] font-bold w-3.5 h-3.5 rounded-full flex items-center justify-center">
                 {displayCount}
               </span>
             )}
           </div>
 
-          <button onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)} className="text-[#FAF7F2] p-1 focus:outline-none">
+          <button onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)} className="text-[#F2EFE9] p-1 focus:outline-none">
             <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               {isMobileMenuOpen ? (
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M6 18L18 6M6 6l12 12" />
@@ -242,7 +242,7 @@ const Navbar = () => {
             initial="hidden"
             animate="visible"
             exit="exit"
-            className="lg:hidden mt-4 bg-[#1A1A1A] border-t border-[#B87333]/10 py-4 px-2 space-y-1 overflow-hidden"
+            className="lg:hidden mt-4 bg-[#2B2D31] border-t border-[#C98A4E]/10 py-4 px-2 space-y-1 overflow-hidden"
           >
             {NAV_LINKS.map((link, i) => {
               const isActive = activeId === link.id;
@@ -255,7 +255,7 @@ const Navbar = () => {
                       onClick={(e) => handleNavClick(e, link)}
                       className="flex items-center justify-between px-3 py-3 text-[11px] uppercase tracking-widest font-semibold transition-colors duration-200 rounded-sm"
                       style={{
-                        color: 'rgba(250, 247, 242, 0.8)',
+                        color: 'rgba(242, 239, 233, 0.8)',
                         backgroundColor: 'transparent',
                         borderLeft: '2px solid transparent'
                       }}
@@ -272,9 +272,9 @@ const Navbar = () => {
                     onClick={(e) => handleNavClick(e, link)}
                     className="flex items-center justify-between px-3 py-3 text-[11px] uppercase tracking-widest font-semibold transition-colors duration-200 rounded-sm"
                     style={{
-                      color: isActive ? '#B87333' : 'rgba(250, 247, 242, 0.8)',
-                      backgroundColor: isActive ? 'rgba(184,115,51,0.07)' : 'transparent',
-                      borderLeft: isActive ? '2px solid #B87333' : '2px solid transparent'
+                      color: isActive ? '#C98A4E' : 'rgba(242, 239, 233, 0.8)',
+                      backgroundColor: isActive ? 'rgba(201,138,78,0.07)' : 'transparent',
+                      borderLeft: isActive ? '2px solid #C98A4E' : '2px solid transparent'
                     }}
                   >
                     {link.name}
@@ -286,7 +286,7 @@ const Navbar = () => {
               custom={NAV_LINKS.length}
               variants={mobileLinkVariants}
               onClick={() => { setIsMobileMenuOpen(false); navigate('/checkout'); }}
-              className="w-full block text-center mt-4 px-4 py-2.5 bg-[#B87333] text-[#1A1A1A] text-[10px] font-bold tracking-widest uppercase rounded-sm font-semibold border-none cursor-pointer"
+              className="w-full block text-center mt-4 px-4 py-2.5 bg-[#C98A4E] text-[#1E2024] text-[10px] font-bold tracking-widest uppercase rounded-sm font-semibold border-none cursor-pointer"
             >
               Get A Quote
             </motion.button>
