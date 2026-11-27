@@ -17,12 +17,14 @@ export const catalogData = [
     name: "Hoodies",
     category: "Apparel",
     subCategory: "Casual Wear",
-    image: "/assets/hoodies black.jpeg",
-    localImageName: "hoodies black.jpeg",
+    image: "/assets/hoodie black.jpeg",
+    localImageName: "hoodie black.jpeg",
     standardColors: STANDARD_COLORS,
     colorImages: {
-          "Black": "/assets/hoodies black.jpeg",
-          "Burgundy": "/assets/hoodies burgundy.jpeg",
+          "Black": "/assets/hoodie black.jpeg",
+          "Burgundy": "/assets/hoodie burgendy.jpeg",
+          "Grey": "/assets/zip up hoodies grey.jpeg",
+          "Navy Blue": "/assets/sportswear hoodies navy blue.jpeg",
           "White": "/assets/hoodie white.jpeg"
     },
     description: "Heavyweight 80/20 cotton-polyester pullover with a double-lined drawstring hood, kangaroo pocket, and ribbed cuffs. Pre-shrunk for wash stability. A premium branding canvas for corporate casual, retail, and team programs.",
@@ -65,14 +67,12 @@ export const catalogData = [
     name: "Long Sleeve T-Shirts",
     category: "Apparel",
     subCategory: "Casual Wear",
-    image: "/assets/long sleeve t-shirts navy blue.jpeg",
-    localImageName: "long sleeve t-shirts navy blue.jpeg",
+    image: "/assets/hoodies black.jpeg",
+    localImageName: "hoodies black.jpeg",
     standardColors: STANDARD_COLORS,
     colorImages: {
-          "Burgundy": "/assets/long sleeve t-shirts burgundy.jpeg",
-          "Grey": "/assets/long sleeve t-shirts grey.jpeg",
-          "Navy Blue": "/assets/long sleeve t-shirts navy blue.jpeg",
-          "White": "/assets/long sleeve t-shirts white.jpeg"
+          "Black": "/assets/hoodies black.jpeg",
+          "Burgundy": "/assets/hoodies burgundy.jpeg"
     },
     description: "Soft-combed cotton long-sleeve jersey with flatlock sleeve seams and ribbed cuffs that hold their shape through repeated washing. Clean surface for screen print and embroidery decoration. Ideal for seasonal uniform and branded outdoor collections.",
   },
@@ -98,13 +98,14 @@ export const catalogData = [
     name: "Zip-Up Hoodies",
     category: "Apparel",
     subCategory: "Casual Wear",
-    image: "/assets/zip up hoodies grey.jpeg",
-    localImageName: "zip up hoodies grey.jpeg",
+    image: "/assets/long sleeve t-shirts navy blue.jpeg",
+    localImageName: "long sleeve t-shirts navy blue.jpeg",
     standardColors: STANDARD_COLORS,
     colorImages: {
-          "Grey": "/assets/zip up hoodies grey.jpeg",
-          "Black": "/assets/hoodies black.jpeg",
-          "Burgundy": "/assets/hoodies burgundy.jpeg"
+          "Black": "/assets/long sleeve t-shirts grey.jpeg",
+          "Burgundy": "/assets/long sleeve t-shirts burgundy.jpeg",
+          "Navy Blue": "/assets/long sleeve t-shirts navy blue.jpeg",
+          "White": "/assets/long sleeve t-shirts white.jpeg"
     },
     description: "Full-zip hoodie with a YKK zipper, brushed fleece interior, and contoured panel seaming for a modern silhouette. Dual hand pockets and a double-lined drawstring hood complete the build. A wardrobe staple for team kits and branded lifestyle collections.",
   },
@@ -131,15 +132,15 @@ export const catalogData = [
     name: "Sweatshirts",
     category: "Apparel",
     subCategory: "Loungewear",
-    image: "/assets/White sweatshirt.png",
-    localImageName: "White sweatshirt.png",
+    image: "/assets/sportswear sweatshirts navy blue.jpeg",
+    localImageName: "sportswear sweatshirts navy blue.jpeg",
     standardColors: STANDARD_COLORS,
     colorImages: {
           "Black": "/assets/sportswear sweatshirts black.jpeg",
           "Burgundy": "/assets/sportswear sweatshirts burgendy.jpeg",
           "Grey": "/assets/sportswear sweatshirts grey.jpeg",
           "Navy Blue": "/assets/sportswear sweatshirts navy blue.jpeg",
-          "White": "/assets/White sweatshirt.png"
+          "White": "/assets/sportswear sweatshirts white.jpeg"
     },
     description: "350gsm cotton-polyester fleece crew-neck with a brushed interior and set-in sleeves for a clean, structured silhouette. Ribbed collar, cuffs, and hem ensure shape retention through institutional laundering. A premium surface for embroidery and screen-print decoration.",
   },
@@ -148,15 +149,15 @@ export const catalogData = [
     name: "Fleece Trousers / Joggers",
     category: "Apparel",
     subCategory: "Loungewear",
-    image: "/assets/sportswear trackpants grey.jpeg",
-    localImageName: "sportswear trackpants grey.jpeg",
+    image: "/assets/fire retardant coveralls.jpeg",
+    localImageName: "fire retardant coveralls.jpeg",
     standardColors: STANDARD_COLORS,
     colorImages: {
-          "Black": "/assets/sportswear trackpants black.jpeg",
-          "Burgundy": "/assets/sportswear trackpants burgendy.jpeg",
-          "Grey": "/assets/sportswear trackpants grey.jpeg",
-          "Navy Blue": "/assets/sportswear trackpants navy blue.jpeg",
-          "White": "/assets/sportswear trackpants white.jpeg"
+          "Black": "/assets/welding trousers.jpeg",
+          "Burgundy": "/assets/industrial work shirts.jpeg",
+          "Grey": "/assets/fire retardant coveralls.jpeg",
+          "Navy Blue": "/assets/coveralls.jpeg",
+          "White": "/assets/bib overalls.jpeg"
     },
     description: "Tapered jogger in a brushed cotton-polyester fleece with an elasticated drawstring waistband and side pockets. Available with deep zipped pockets for active or streetwear applications. Designed for team loungewear and private-label leisure collections.",
   },
@@ -165,15 +166,15 @@ export const catalogData = [
     name: "Sweatpants",
     category: "Apparel",
     subCategory: "Loungewear",
-    image: "/assets/sportswear trackpants black.jpeg",
-    localImageName: "sportswear trackpants black.jpeg",
+    image: "/assets/work trousers.jpeg",
+    localImageName: "work trousers.jpeg",
     standardColors: STANDARD_COLORS,
     colorImages: {
-          "Black": "/assets/sportswear trackpants black.jpeg",
-          "Burgundy": "/assets/sportswear trackpants burgendy.jpeg",
-          "Grey": "/assets/sportswear trackpants grey.jpeg",
-          "Navy Blue": "/assets/sportswear trackpants navy blue.jpeg",
-          "White": "/assets/sportswear trackpants white.jpeg"
+          "Black": "/assets/work trousers.jpeg",
+          "Burgundy": "/assets/workwear cargo pants.jpeg",
+          "Grey": "/assets/fire retardant coveralls.jpeg",
+          "Navy Blue": "/assets/welding jackets.jpeg",
+          "White": "/assets/mechanic uniforms.jpeg"
     },
     description: "Straight-cut fleece sweatpant with ribbed ankle cuffs, side and rear pockets, and a wide elasticated drawstring waistband. Pre-shrunk fabric maintains texture through high-frequency laundering. Suited for team and staff loungewear programs.",
   },
@@ -182,14 +183,15 @@ export const catalogData = [
     name: "Shorts",
     category: "Apparel",
     subCategory: "Loungewear",
-    image: "/assets/sportswear shorts black.jpeg",
-    localImageName: "sportswear shorts black.jpeg",
+    image: "/assets/chef coats and jackets.jpeg",
+    localImageName: "chef coats and jackets.jpeg",
     standardColors: STANDARD_COLORS,
     colorImages: {
-          "Black": "/assets/sportswear shorts black.jpeg",
-          "Grey": "/assets/sportswear shorts grey.jpeg",
-          "Navy Blue": "/assets/sportswear shorts navy blue.jpeg",
-          "White": "/assets/sportswear shorts white.jpeg"
+          "Black": "/assets/chef coats and jackets.jpeg",
+          "Burgundy": "/assets/chef aprons.jpeg",
+          "Grey": "/assets/housekeeping uniforms.jpeg",
+          "Navy Blue": "/assets/hotel staff suiting.jpeg",
+          "White": "/assets/lab coats.jpeg"
     },
     description: "Lightweight cotton-blend pull-on short with an elasticated drawstring waist and clean-finished hem. Side pockets and a minimal design offer a clean canvas for embroidery or heat transfer decoration. Versatile for gym wear, summer uniforms, and retail basics.",
   },
@@ -198,14 +200,15 @@ export const catalogData = [
     name: "Tank Tops",
     category: "Apparel",
     subCategory: "Loungewear",
-    image: "/assets/tanktops black.jpeg",
-    localImageName: "tanktops black.jpeg",
+    image: "/assets/security uniforms.jpeg",
+    localImageName: "security uniforms.jpeg",
     standardColors: STANDARD_COLORS,
     colorImages: {
-          "Black": "/assets/tanktops black.jpeg",
-          "Burgundy": "/assets/tank tops burgendy.jpeg",
-          "Navy Blue": "/assets/tanktops navy blue.jpeg",
-          "White": "/assets/tanktops white.jpeg"
+          "Black": "/assets/security uniforms.jpeg",
+          "Burgundy": "/assets/reflective safety vests.jpeg",
+          "Grey": "/assets/caps and headwear.jpeg",
+          "Navy Blue": "/assets/medical scrubs.jpeg",
+          "White": "/assets/rain suits and waterproof jackets.jpeg"
     },
     description: "Fine-ribbed combed cotton sleeveless tank available in a standard or racerback cut with a clean taped neckline. Excellent breathability for warm-climate and active wear contexts. Suited for gym collections, hospitality layering, and athlete uniform programs.",
   },
@@ -214,15 +217,11 @@ export const catalogData = [
     name: "Pyjamas and Loungewear",
     category: "Apparel",
     subCategory: "Loungewear",
-    image: "/assets/tracksuits grey.jpeg",
-    localImageName: "tracksuits grey.jpeg",
+    image: "/assets/gen-pyjamas-loungewear-grey.jpeg",
+    localImageName: "gen-pyjamas-loungewear-grey.jpeg",
     standardColors: STANDARD_COLORS,
     colorImages: {
-          "Black": "/assets/tracksuits black.jpeg",
-          "Burgundy": "/assets/tracksuits burgendyjpeg.jpeg",
-          "Grey": "/assets/tracksuits grey.jpeg",
-          "Navy Blue": "/assets/tracksuits navy blue.jpeg",
-          "White": "/assets/tracksuits white.jpeg"
+          "Grey": "/assets/gen-pyjamas-loungewear-grey.jpeg"
     },
     description: "Cotton-modal two-piece loungewear set with a V-neck top and elasticated drawstring trousers in coordinated colorways. Skin-friendly and suitable for extended wear. Designed for luxury hotel amenity gifting, wellness brands, and upscale retail.",
   },
@@ -249,15 +248,11 @@ export const catalogData = [
     name: "Vests",
     category: "Apparel",
     subCategory: "Knitwear",
-    image: "/assets/sportswear jacket grey.jpeg",
-    localImageName: "sportswear jacket grey.jpeg",
+    image: "/assets/gen-knit-vest-grey.jpeg",
+    localImageName: "gen-knit-vest-grey.jpeg",
     standardColors: STANDARD_COLORS,
     colorImages: {
-          "Black": "/assets/sportswear jacket black.jpeg",
-          "Burgundy": "/assets/sportswear jacket burgendy.jpeg",
-          "Grey": "/assets/sportswear jacket grey.jpeg",
-          "Navy Blue": "/assets/sportswear jacket navy blue.jpeg",
-          "White": "/assets/sportswear jacket white.jpeg"
+          "Grey": "/assets/gen-knit-vest-grey.jpeg"
     },
     description: "Fine-gauge ribbed knitwear vest with a structured V-neckline that layers effortlessly over shirts and tees. Available with zip or button front in vest or gilet styles. Suited for hospitality, events, and smart-casual uniform collections.",
   },
@@ -266,13 +261,10 @@ export const catalogData = [
     name: "Chinos and Casual Trousers",
     category: "Apparel",
     subCategory: "Knitwear",
-    image: "/assets/safari suits grey.jpeg",
-    localImageName: "safari suits grey.jpeg",
+    image: null,
+    localImageName: null,
     standardColors: STANDARD_COLORS,
-    colorImages: {
-          "Grey": "/assets/safari suits grey.jpeg",
-          "Navy Blue": "/assets/safari suits navy blue.jpeg"
-    },
+    colorImages: {},
     description: "Mid-rise slim-fit chino in 97/3 cotton-elastane stretch twill with flat-front construction and clean pockets. Sharp crease line and all-day stretch comfort for client-facing corporate environments. The cornerstone of business-casual uniform wardrobes.",
   },
   {
@@ -280,11 +272,11 @@ export const catalogData = [
     name: "Cargo Pants",
     category: "Apparel",
     subCategory: "Knitwear",
-    image: "/assets/workwear cargo pants.jpeg",
-    localImageName: "workwear cargo pants.jpeg",
+    image: "/assets/gen-workwear-cargo-pants-black.jpeg",
+    localImageName: "gen-workwear-cargo-pants-black.jpeg",
     standardColors: STANDARD_COLORS,
     colorImages: {
-          "Black": "/assets/workwear cargo pants.jpeg"
+          "Black": "/assets/gen-workwear-cargo-pants-black.jpeg"
     },
     description: "Utility cargo trouser with multiple bellows pockets, reinforced belt loops, and bar-tacked stress points. Available in relaxed or contemporary tapered silhouettes. Designed for workwear-adjacent casual lines, outdoor collections, and field operations.",
   },
@@ -293,15 +285,11 @@ export const catalogData = [
     name: "Knitwear and Cardigans",
     category: "Apparel",
     subCategory: "Knitwear",
-    image: "/assets/sportswear sweatshirts grey.jpeg",
-    localImageName: "sportswear sweatshirts grey.jpeg",
+    image: "/assets/gen-cardigan-grey.jpeg",
+    localImageName: "gen-cardigan-grey.jpeg",
     standardColors: STANDARD_COLORS,
     colorImages: {
-          "Black": "/assets/sportswear sweatshirts black.jpeg",
-          "Burgundy": "/assets/sportswear sweatshirts burgendy.jpeg",
-          "Grey": "/assets/sportswear sweatshirts grey.jpeg",
-          "Navy Blue": "/assets/sportswear sweatshirts navy blue.jpeg",
-          "White": "/assets/sportswear sweatshirts white.jpeg"
+          "Grey": "/assets/gen-cardigan-grey.jpeg"
     },
     description: "Fine merino-blend open-front cardigan with ribbed cuffs and hem, available with button or zip front options. Breathable warmth suited to temperature-controlled professional environments. A refined layering piece for corporate gifting and hospitality programs.",
   },
@@ -314,11 +302,11 @@ export const catalogData = [
     name: "Coveralls",
     category: "Uniform & Workwear",
     subCategory: "Industrial Workwear",
-    image: "/assets/coveralls.jpeg",
-    localImageName: "coveralls.jpeg",
+    image: "/assets/gen-coveralls-black.jpeg",
+    localImageName: "gen-coveralls-black.jpeg",
     standardColors: STANDARD_COLORS,
     colorImages: {
-          "Black": "/assets/coveralls.jpeg"
+          "Black": "/assets/gen-coveralls-black.jpeg"
     },
     description: "One-piece 65/35 poly-cotton twill coverall with a brass-hardware zip, reinforced knees and elbows, and multiple utility pockets. Engineered for industrial site demands with corporate embroidery capability at chest and back. Available in bulk from 50-unit minimum orders.",
   },
@@ -327,12 +315,10 @@ export const catalogData = [
     name: "Overalls",
     category: "Uniform & Workwear",
     subCategory: "Industrial Workwear",
-    image: "/assets/overalls.jpeg",
-    localImageName: "overalls.jpeg",
+    image: null,
+    localImageName: null,
     standardColors: STANDARD_COLORS,
-    colorImages: {
-          "Black": "/assets/overalls.jpeg"
-    },
+    colorImages: {},
     description: "Heavy cotton-canvas bib-and-brace overall with metal-clasp adjustable straps, hammer loops, and ample cargo pockets. Reinforced knee area for extended garment life. Trusted across construction, agriculture, and industrial manufacturing sectors.",
   },
   {
@@ -340,12 +326,10 @@ export const catalogData = [
     name: "Industrial Work Shirts",
     category: "Uniform & Workwear",
     subCategory: "Industrial Workwear",
-    image: "/assets/industrial work shirts.jpeg",
-    localImageName: "industrial work shirts.jpeg",
+    image: null,
+    localImageName: null,
     standardColors: STANDARD_COLORS,
-    colorImages: {
-          "Black": "/assets/industrial work shirts.jpeg"
-    },
+    colorImages: {},
     description: "Long-sleeve 65/35 poly-cotton work shirt with a concealed button placket, pen-divider chest pocket, and collar options. Engineered to carry high-stitch embroidery through commercial laundering without bleed or shrinkage. The foundational piece for industrial and maintenance uniform programs.",
   },
   {
@@ -353,11 +337,11 @@ export const catalogData = [
     name: "Work Trousers",
     category: "Uniform & Workwear",
     subCategory: "Industrial Workwear",
-    image: "/assets/work trousers.jpeg",
-    localImageName: "work trousers.jpeg",
+    image: "/assets/gen-work-trousers-black.jpeg",
+    localImageName: "gen-work-trousers-black.jpeg",
     standardColors: STANDARD_COLORS,
     colorImages: {
-          "Black": "/assets/work trousers.jpeg"
+          "Black": "/assets/gen-work-trousers-black.jpeg"
     },
     description: "Mechanical-stretch twill work trouser with articulated knees, multiple tool pockets, and heavy-duty belt loops. Bar-tacked stress points extend garment life through daily intensive wear. The everyday foundation of any industrial or trade uniform program.",
   },
@@ -366,11 +350,11 @@ export const catalogData = [
     name: "Cargo Pants",
     category: "Uniform & Workwear",
     subCategory: "Industrial Workwear",
-    image: "/assets/workwear cargo pants.jpeg",
-    localImageName: "workwear cargo pants.jpeg",
+    image: "/assets/gen-workwear-cargo-pants-black.jpeg",
+    localImageName: "gen-workwear-cargo-pants-black.jpeg",
     standardColors: STANDARD_COLORS,
     colorImages: {
-          "Black": "/assets/workwear cargo pants.jpeg"
+          "Black": "/assets/gen-workwear-cargo-pants-black.jpeg"
     },
     description: "Heavy-duty workwear cargo trouser with reinforced knees, multiple secure bellows pockets, and triple-needle seam construction. Designed for logistics, construction, and field operations requiring robust utility. Compatible with team embroidery branding programs.",
   },
@@ -379,12 +363,10 @@ export const catalogData = [
     name: "Bib Overalls",
     category: "Uniform & Workwear",
     subCategory: "Industrial Workwear",
-    image: "/assets/bib overalls.jpeg",
-    localImageName: "bib overalls.jpeg",
+    image: null,
+    localImageName: null,
     standardColors: STANDARD_COLORS,
-    colorImages: {
-          "Black": "/assets/bib overalls.jpeg"
-    },
+    colorImages: {},
     description: "Heavy cotton-canvas bib overall with hammer loops, carpenter pockets, and adjustable metal-buckle shoulder straps. The wide bib provides excellent branding real estate for embroidered logos. Trusted across construction, carpentry, and industrial manufacturing.",
   },
   {
@@ -392,12 +374,10 @@ export const catalogData = [
     name: "Mechanic Uniforms",
     category: "Uniform & Workwear",
     subCategory: "Industrial Workwear",
-    image: "/assets/mechanic uniforms.jpeg",
-    localImageName: "mechanic uniforms.jpeg",
+    image: null,
+    localImageName: null,
     standardColors: STANDARD_COLORS,
-    colorImages: {
-          "Black": "/assets/mechanic uniforms.jpeg"
-    },
+    colorImages: {},
     description: "Durable poly-cotton two-piece mechanic uniform with an oil-resistant finish, multi-pocket design, and reinforced stress points. Contrast topstitching delivers professional branding impact. Suited for automotive, engineering, and manufacturing operations.",
   },
   {
@@ -405,11 +385,11 @@ export const catalogData = [
     name: "Fire-Retardant (FR) Coveralls",
     category: "Uniform & Workwear",
     subCategory: "Industrial Workwear",
-    image: "/assets/fire retardant coveralls.jpeg",
-    localImageName: "fire retardant coveralls.jpeg",
+    image: "/assets/gen-fr-coveralls-navy.jpeg",
+    localImageName: "gen-fr-coveralls-navy.jpeg",
     standardColors: STANDARD_COLORS,
     colorImages: {
-          "Black": "/assets/fire retardant coveralls.jpeg"
+          "Navy Blue": "/assets/gen-fr-coveralls-navy.jpeg"
     },
     description: "Arc-rated FR coverall meeting EN ISO 11612 standards in an inherently non-melting FR cotton or modacrylic blend. Antistatic properties reduce ignition risk in explosive atmospheres. Designed for oil and gas, petrochemical, and electrical utilities operations.",
   },
@@ -418,11 +398,11 @@ export const catalogData = [
     name: "Welding Jackets",
     category: "Uniform & Workwear",
     subCategory: "Industrial Workwear",
-    image: "/assets/welding jackets.jpeg",
-    localImageName: "welding jackets.jpeg",
+    image: "/assets/gen-welding-jacket-black.jpeg",
+    localImageName: "gen-welding-jacket-black.jpeg",
     standardColors: STANDARD_COLORS,
     colorImages: {
-          "Black": "/assets/welding jackets.jpeg"
+          "Black": "/assets/gen-welding-jacket-black.jpeg"
     },
     description: "Split cowhide leather or FR cotton welding jacket with a stand-up collar, reinforced stress stitching, and optional Nomex inner lining. Certified protection against welding spatter, arc flash, and radiant heat. Compliant with EN ISO 11611 welding protection standards.",
   },
@@ -431,12 +411,10 @@ export const catalogData = [
     name: "Welding Trousers",
     category: "Uniform & Workwear",
     subCategory: "Industrial Workwear",
-    image: "/assets/welding trousers.jpeg",
-    localImageName: "welding trousers.jpeg",
+    image: null,
+    localImageName: null,
     standardColors: STANDARD_COLORS,
-    colorImages: {
-          "Black": "/assets/welding trousers.jpeg"
-    },
+    colorImages: {},
     description: "Professional welding trousers with split-leather protection panels at the thigh, knee, and lower leg. Heat-resistant thread seams throughout. Designed to complete the full PPE ensemble for EN ISO 11611 Class 1 and 2 environments.",
   },
   // ── Hospitality Uniforms ────────────────────────────────────
@@ -445,12 +423,10 @@ export const catalogData = [
     name: "Hotel Staff Suiting",
     category: "Uniform & Workwear",
     subCategory: "Hospitality Uniforms",
-    image: "/assets/hotel staff suiting.jpeg",
-    localImageName: "hotel staff suiting.jpeg",
+    image: null,
+    localImageName: null,
     standardColors: STANDARD_COLORS,
-    colorImages: {
-          "Navy Blue": "/assets/hotel staff suiting.jpeg"
-    },
+    colorImages: {},
     description: "Tailored poly-viscose two-piece suit with a double-vent jacket and flat-front trousers for a sharp, wrinkle-resistant drape across long service shifts. Designed for concierge, front desk, and management teams representing a property's luxury standard. Embroidered badges and monogramming available.",
   },
   {
@@ -458,11 +434,11 @@ export const catalogData = [
     name: "Chef Coats and Jackets",
     category: "Uniform & Workwear",
     subCategory: "Hospitality Uniforms",
-    image: "/assets/chef coats and jackets.jpeg",
-    localImageName: "chef coats and jackets.jpeg",
+    image: "/assets/gen-chef-coat-black.jpeg",
+    localImageName: "gen-chef-coat-black.jpeg",
     standardColors: STANDARD_COLORS,
     colorImages: {
-          "Black": "/assets/chef coats and jackets.jpeg"
+          "Black": "/assets/gen-chef-coat-black.jpeg"
     },
     description: "Traditional double-breasted 65/35 poly-cotton chef coat with knotted fabric buttons and a reversible front for extended service wear. Roll-up buttoned cuffs allow quick adaptation between tasks. Available with custom chest embroidery for restaurant and catering brands.",
   },
@@ -471,11 +447,11 @@ export const catalogData = [
     name: "Chef Aprons",
     category: "Uniform & Workwear",
     subCategory: "Hospitality Uniforms",
-    image: "/assets/chef aprons.jpeg",
-    localImageName: "chef aprons.jpeg",
+    image: "/assets/gen-chef-apron-burgundy.jpeg",
+    localImageName: "gen-chef-apron-burgundy.jpeg",
     standardColors: STANDARD_COLORS,
     colorImages: {
-          "Burgundy": "/assets/chef aprons.jpeg"
+          "Burgundy": "/assets/gen-chef-apron-burgundy.jpeg"
     },
     description: "Professional bib or waist apron in heavy canvas or poly-cotton twill with adjustable straps and kangaroo or waist pockets. Soil-release finish facilitates rapid commercial laundering. Available for embroidered restaurant, catering, and hotel brand identification.",
   },
@@ -484,12 +460,10 @@ export const catalogData = [
     name: "Housekeeping Uniforms",
     category: "Uniform & Workwear",
     subCategory: "Hospitality Uniforms",
-    image: "/assets/housekeeping uniforms.jpeg",
-    localImageName: "housekeeping uniforms.jpeg",
+    image: null,
+    localImageName: null,
     standardColors: STANDARD_COLORS,
-    colorImages: {
-          "Grey": "/assets/housekeeping uniforms.jpeg"
-    },
+    colorImages: {},
     description: "Durable soil-release poly-cotton housekeeping uniform in dress or trouser-set configurations with practical pocket placement. Easy-care finish withstands high-frequency commercial laundering without color fade. Designed for hotel, healthcare, and facility management operators.",
   },
   {
@@ -497,12 +471,10 @@ export const catalogData = [
     name: "Waiter and Restaurant Uniforms",
     category: "Uniform & Workwear",
     subCategory: "Hospitality Uniforms",
-    image: "/assets/waiter and restaurant uniforms.jpeg",
-    localImageName: "waiter and restaurant uniforms.jpeg",
+    image: null,
+    localImageName: null,
     standardColors: STANDARD_COLORS,
-    colorImages: {
-          "Burgundy": "/assets/waiter and restaurant uniforms.jpeg"
-    },
+    colorImages: {},
     description: "Coordinated server uniform set in matched colorways with stretch-panel inserts for ease of service movement. Tailored silhouette suits premium dining and hospitality front-of-house environments. Available with custom embroidery and coordinating tie and apron options.",
   },
   // ── Medical Uniforms ────────────────────────────────────────
@@ -511,11 +483,11 @@ export const catalogData = [
     name: "Lab Coats",
     category: "Uniform & Workwear",
     subCategory: "Medical Uniforms",
-    image: "/assets/lab coats.jpeg",
-    localImageName: "lab coats.jpeg",
+    image: "/assets/gen-lab-coat-white.jpeg",
+    localImageName: "gen-lab-coat-white.jpeg",
     standardColors: STANDARD_COLORS,
     colorImages: {
-          "White": "/assets/lab coats.jpeg"
+          "White": "/assets/gen-lab-coat-white.jpeg"
     },
     description: "Knee-length soil-release 65/35 poly-cotton lab coat with a pen-divider breast pocket, adjustable back belt, and easy-care finish rated for autoclave laundering. Clean, authoritative presentation for laboratory, pharmacy, and clinical environments. Custom embroidery and patch badge options available.",
   },
@@ -524,12 +496,10 @@ export const catalogData = [
     name: "Medical Scrubs",
     category: "Uniform & Workwear",
     subCategory: "Medical Uniforms",
-    image: "/assets/medical scrubs.jpeg",
-    localImageName: "medical scrubs.jpeg",
+    image: null,
+    localImageName: null,
     standardColors: STANDARD_COLORS,
-    colorImages: {
-          "Navy Blue": "/assets/medical scrubs.jpeg"
-    },
+    colorImages: {},
     description: "Lightweight moisture-wicking poly-cotton two-piece scrub set with a V-neck tunic, cargo pockets, and elasticated drawstring trousers. Antimicrobial treatment available for clinical hygiene compliance. The trusted uniform solution for nursing, surgical, and allied health professionals.",
   },
   // ── Corporate Uniforms ──────────────────────────────────────
@@ -552,13 +522,10 @@ export const catalogData = [
     name: "Corporate Uniforms and Blazers",
     category: "Uniform & Workwear",
     subCategory: "Corporate Uniforms",
-    image: "/assets/safari suits grey.jpeg",
-    localImageName: "safari suits grey.jpeg",
+    image: null,
+    localImageName: null,
     standardColors: STANDARD_COLORS,
-    colorImages: {
-          "Grey": "/assets/safari suits grey.jpeg",
-          "Navy Blue": "/assets/safari suits navy blue.jpeg"
-    },
+    colorImages: {},
     description: "Single-breasted tailored blazer in wrinkle-resistant poly-viscose suiting with a structured welt pocket and clean lapel. Establishes a cohesive, authoritative brand identity for corporate front-of-house and service teams. Custom lining print and embroidered badge options available.",
   },
   // ── Safety Wear ─────────────────────────────────────────────
@@ -567,12 +534,10 @@ export const catalogData = [
     name: "High Visibility (Hi-Vis) Jackets",
     category: "Uniform & Workwear",
     subCategory: "Safety Wear",
-    image: "/assets/reflective safety vests.jpeg",
-    localImageName: "reflective safety vests.jpeg",
+    image: null,
+    localImageName: null,
     standardColors: STANDARD_COLORS,
-    colorImages: {
-          "Burgundy": "/assets/reflective safety vests.jpeg"
-    },
+    colorImages: {},
     description: "Class 3 hi-vis jacket with 360-degree retro-reflective tape, waterproof outer shell, and a removable quilted inner fleece. Meets EN ISO 20471 certification for road, rail, and construction site operations. Compatible with embroidered company identification within standard compliance guidelines.",
   },
   {
@@ -580,11 +545,11 @@ export const catalogData = [
     name: "Security Uniforms",
     category: "Uniform & Workwear",
     subCategory: "Safety Wear",
-    image: "/assets/security uniforms.jpeg",
-    localImageName: "security uniforms.jpeg",
+    image: "/assets/gen-security-uniform-black.jpeg",
+    localImageName: "gen-security-uniform-black.jpeg",
     standardColors: STANDARD_COLORS,
     colorImages: {
-          "Black": "/assets/security uniforms.jpeg"
+          "Black": "/assets/gen-security-uniform-black.jpeg"
     },
     description: "Durable poly-wool security uniform set with a structured shirt, epaulette loops for rank insignia, and reinforced-waist trousers. Projects authority and brand consistency for guarding and event stewarding operations. Coordinating tie, belt, and badge programs available.",
   },
@@ -593,12 +558,10 @@ export const catalogData = [
     name: "Reflective Safety Vests",
     category: "Uniform & Workwear",
     subCategory: "Safety Wear",
-    image: "/assets/reflective safety vests.jpeg",
-    localImageName: "reflective safety vests.jpeg",
+    image: "/assets/gen-safety-vest-orange.jpeg",
+    localImageName: "gen-safety-vest-orange.jpeg",
     standardColors: STANDARD_COLORS,
-    colorImages: {
-          "Burgundy": "/assets/reflective safety vests.jpeg"
-    },
+    colorImages: {},
     description: "Lightweight EN ISO 20471 Class 2 compliant safety vest with retro-reflective tape, multiple secure pockets, and adjustable side straps. Breakaway release options available for safety-critical applications. Compatible with printed and embroidered branding within EN standard guidelines.",
   },
   {
@@ -606,12 +569,10 @@ export const catalogData = [
     name: "Rain Suits and Waterproof Jackets",
     category: "Uniform & Workwear",
     subCategory: "Safety Wear",
-    image: "/assets/rain suits and waterproof jackets.jpeg",
-    localImageName: "rain suits and waterproof jackets.jpeg",
+    image: null,
+    localImageName: null,
     standardColors: STANDARD_COLORS,
-    colorImages: {
-          "White": "/assets/rain suits and waterproof jackets.jpeg"
-    },
+    colorImages: {},
     description: "Fully seam-sealed PU-coated nylon rain suit with taped seams, adjustable storm cuffs, and a packable hood. Breathable inner membrane prevents moisture buildup during active wear. Available with hi-vis panels and reflective tape for combined safety and weather protection.",
   },
   {
@@ -619,12 +580,10 @@ export const catalogData = [
     name: "Caps and Headwear",
     category: "Uniform & Workwear",
     subCategory: "Safety Wear",
-    image: "/assets/caps and headwear.jpeg",
-    localImageName: "caps and headwear.jpeg",
+    image: null,
+    localImageName: null,
     standardColors: STANDARD_COLORS,
-    colorImages: {
-          "Grey": "/assets/caps and headwear.jpeg"
-    },
+    colorImages: {},
     description: "Six-panel structured work cap in twill, mesh-back, or brushed cotton with snapback or fitted closure. Front panel accepts up to 10,000-stitch embroidery for premium branding impact. Suited for corporate gifting, events, and large-team uniform headwear programs.",
   },
   // ============================================================
@@ -848,7 +807,8 @@ export const catalogData = [
     standardColors: STANDARD_COLORS,
     colorImages: {
           "Black": "/assets/tanktops black.jpeg",
-          "Burgundy": "/assets/tank tops burgendy.jpeg",
+          "Burgundy": "/assets/reflective safety vests.jpeg",
+          "Grey": "/assets/caps and headwear.jpeg",
           "Navy Blue": "/assets/tanktops navy blue.jpeg",
           "White": "/assets/tanktops white.jpeg"
     },
@@ -881,6 +841,7 @@ export const catalogData = [
     standardColors: STANDARD_COLORS,
     colorImages: {
           "Black": "/assets/sportswear shorts black.jpeg",
+          "Burgundy": "/assets/waiter and restaurant uniforms.jpeg",
           "Grey": "/assets/sportswear shorts grey.jpeg",
           "Navy Blue": "/assets/sportswear shorts navy blue.jpeg",
           "White": "/assets/sportswear shorts white.jpeg"
@@ -893,13 +854,14 @@ export const catalogData = [
     name: "Performance Polo Shirts",
     category: "Sportswear",
     subCategory: "Performance Wear",
-    image: "/assets/polo shirts black.jpeg",
-    localImageName: "polo shirts black.jpeg",
+    image: "/assets/perfomance polos black.jpeg",
+    localImageName: "perfomance polos black.jpeg",
     standardColors: STANDARD_COLORS,
     colorImages: {
-          "Black": "/assets/polo shirts black.jpeg",
-          "Burgundy": "/assets/polo shirts burgundy.jpeg",
-          "White": "/assets/polo shirts white.jpeg"
+          "Black": "/assets/perfomance polos black.jpeg",
+          "Burgundy": "/assets/perfomance polos burgendy.jpeg",
+          "Navy Blue": "/assets/polo shirts navy blue 2.jpeg",
+          "White": "/assets/perfomance polos white.jpeg"
     },
     description: "Technical moisture-wicking piqué polo with a structured collar that holds its form through training and UPF 30+ fabric for outdoor protection. Anti-odor treatment extends freshness between wash cycles. Designed for golf, tennis, and corporate sports programs.",
   },
@@ -909,13 +871,14 @@ export const catalogData = [
     name: "Hoodies",
     category: "Sportswear",
     subCategory: "Athleisure Wear",
-    image: "/assets/hoodies black.jpeg",
-    localImageName: "hoodies black.jpeg",
+    image: "/assets/sportswear hoodies black.jpeg",
+    localImageName: "sportswear hoodies black.jpeg",
     standardColors: STANDARD_COLORS,
     colorImages: {
-          "Black": "/assets/hoodies black.jpeg",
-          "Burgundy": "/assets/hoodies burgundy.jpeg",
-          "White": "/assets/hoodie white.jpeg"
+          "Black": "/assets/sportswear hoodies black.jpeg",
+          "Burgundy": "/assets/sportswear hoodies burgendy.jpeg",
+          "Navy Blue": "/assets/sportswear hoodies navy blue.jpeg",
+          "White": "/assets/sportswear hoodies white.jpeg"
     },
     description: "320gsm garment-dyed cotton-poly fleece athleisure hoodie with a drop-shoulder silhouette, large kangaroo pocket, and brushed interior. Relaxed, oversized construction for an effortless lifestyle aesthetic. Premium branding potential through embroidery and screen print at volume.",
   },
@@ -924,15 +887,15 @@ export const catalogData = [
     name: "Sweatshirts",
     category: "Sportswear",
     subCategory: "Athleisure Wear",
-    image: "/assets/White sweatshirt.png",
-    localImageName: "White sweatshirt.png",
+    image: "/assets/sportswear sweatshirts navy blue.jpeg",
+    localImageName: "sportswear sweatshirts navy blue.jpeg",
     standardColors: STANDARD_COLORS,
     colorImages: {
           "Black": "/assets/sportswear sweatshirts black.jpeg",
           "Burgundy": "/assets/sportswear sweatshirts burgendy.jpeg",
           "Grey": "/assets/sportswear sweatshirts grey.jpeg",
           "Navy Blue": "/assets/sportswear sweatshirts navy blue.jpeg",
-          "White": "/assets/White sweatshirt.png"
+          "White": "/assets/sportswear sweatshirts white.jpeg"
     },
     description: "Midweight garment-dyed cotton fleece crew-neck with raw-cut or classic ribbed hem options for a contemporary or structured finish. Minimal design positions it as a cornerstone piece for athleisure and casual lifestyle collections. Clean canvas for embroidery branding.",
   },
@@ -975,14 +938,15 @@ export const catalogData = [
     name: "Shorts",
     category: "Sportswear",
     subCategory: "Athleisure Wear",
-    image: "/assets/sportswear shorts black.jpeg",
-    localImageName: "sportswear shorts black.jpeg",
+    image: "/assets/chef coats and jackets.jpeg",
+    localImageName: "chef coats and jackets.jpeg",
     standardColors: STANDARD_COLORS,
     colorImages: {
-          "Black": "/assets/sportswear shorts black.jpeg",
-          "Grey": "/assets/sportswear shorts grey.jpeg",
-          "Navy Blue": "/assets/sportswear shorts navy blue.jpeg",
-          "White": "/assets/sportswear shorts white.jpeg"
+          "Black": "/assets/chef coats and jackets.jpeg",
+          "Burgundy": "/assets/chef aprons.jpeg",
+          "Grey": "/assets/housekeeping uniforms.jpeg",
+          "Navy Blue": "/assets/hotel staff suiting.jpeg",
+          "White": "/assets/lab coats.jpeg"
     },
     description: "Above-the-knee cotton-terry or performance fabric athleisure short with an elasticated drawstring waistband and side pockets. Bridges gym and street aesthetics for lifestyle brands and branded merchandise programs. Compatible with embroidery and heat transfer decoration.",
   },

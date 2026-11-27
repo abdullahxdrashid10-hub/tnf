@@ -24,3 +24,6 @@ Thumbs.db
 
 # Zip/archive files (accidentally included earlier)
 *.zip
+
+.vercel
+.env*
